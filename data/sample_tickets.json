@@ -1,0 +1,247 @@
+[
+  {
+    "text": "I was charged twice for my order and need one payment refunded today.",
+    "category": "Billing",
+    "priority": "P2",
+    "sentiment": "Frustrated",
+    "team": "Payments team"
+  },
+  {
+    "text": "My card payment failed but money was deducted from my bank.",
+    "category": "Billing",
+    "priority": "P2",
+    "sentiment": "Negative",
+    "team": "Payments team"
+  },
+  {
+    "text": "Please send my invoice for last month when possible.",
+    "category": "Billing",
+    "priority": "P4",
+    "sentiment": "Neutral",
+    "team": "Payments team"
+  },
+  {
+    "text": "I think this transaction is fraudulent and urgent.",
+    "category": "Billing",
+    "priority": "P1",
+    "sentiment": "Frustrated",
+    "team": "Payments team"
+  },
+  {
+    "text": "The subscription price on my bill looks incorrect.",
+    "category": "Billing",
+    "priority": "P3",
+    "sentiment": "Negative",
+    "team": "Payments team"
+  },
+  {
+    "text": "The mobile app crashes every time I open the checkout page.",
+    "category": "Bug report",
+    "priority": "P2",
+    "sentiment": "Frustrated",
+    "team": "Technical support"
+  },
+  {
+    "text": "I found a bug: the search button does nothing.",
+    "category": "Bug report",
+    "priority": "P3",
+    "sentiment": "Negative",
+    "team": "Technical support"
+  },
+  {
+    "text": "The website is down and nobody can place orders. This is critical.",
+    "category": "Bug report",
+    "priority": "P1",
+    "sentiment": "Frustrated",
+    "team": "Technical support"
+  },
+  {
+    "text": "Images are not loading on the product page.",
+    "category": "Bug report",
+    "priority": "P3",
+    "sentiment": "Neutral",
+    "team": "Technical support"
+  },
+  {
+    "text": "The latest update fixed the issue, thank you!",
+    "category": "Bug report",
+    "priority": "P3",
+    "sentiment": "Positive",
+    "team": "Technical support"
+  },
+  {
+    "text": "I cannot log in to my account and need access immediately.",
+    "category": "Account",
+    "priority": "P1",
+    "sentiment": "Frustrated",
+    "team": "Account team"
+  },
+  {
+    "text": "How can I change the email address on my profile?",
+    "category": "Account",
+    "priority": "P4",
+    "sentiment": "Neutral",
+    "team": "Account team"
+  },
+  {
+    "text": "The password reset email never arrives. Please help today.",
+    "category": "Account",
+    "priority": "P2",
+    "sentiment": "Negative",
+    "team": "Account team"
+  },
+  {
+    "text": "Please delete my old account.",
+    "category": "Account",
+    "priority": "P3",
+    "sentiment": "Neutral",
+    "team": "Account team"
+  },
+  {
+    "text": "I love the new profile settings, thanks!",
+    "category": "Account",
+    "priority": "P3",
+    "sentiment": "Positive",
+    "team": "Account team"
+  },
+  {
+    "text": "My delivery arrived two hours late and the food was cold.",
+    "category": "Other",
+    "priority": "P2",
+    "sentiment": "Negative",
+    "team": "Customer care"
+  },
+  {
+    "text": "What are your customer support hours?",
+    "category": "Other",
+    "priority": "P4",
+    "sentiment": "Neutral",
+    "team": "Customer care"
+  },
+  {
+    "text": "I am extremely disappointed with the service. This is unacceptable.",
+    "category": "Other",
+    "priority": "P3",
+    "sentiment": "Frustrated",
+    "team": "Customer care"
+  },
+  {
+    "text": "Your staff were wonderful. Thank you for the help.",
+    "category": "Other",
+    "priority": "P3",
+    "sentiment": "Positive",
+    "team": "Customer care"
+  },
+  {
+    "text": "Can you explain how your loyalty programme works?",
+    "category": "Other",
+    "priority": "P4",
+    "sentiment": "Neutral",
+    "team": "Customer care"
+  },
+  {
+    "text": "Please reverse the duplicate charge on my account.",
+    "category": "Billing",
+    "priority": "P2",
+    "sentiment": "Negative",
+    "team": "Payments team"
+  },
+  {
+    "text": "I need a receipt for my recent purchase.",
+    "category": "Billing",
+    "priority": "P4",
+    "sentiment": "Neutral",
+    "team": "Payments team"
+  },
+  {
+    "text": "My payment is pending for over an hour.",
+    "category": "Billing",
+    "priority": "P2",
+    "sentiment": "Frustrated",
+    "team": "Payments team"
+  },
+  {
+    "text": "The checkout page shows an incorrect tax amount.",
+    "category": "Bug report",
+    "priority": "P3",
+    "sentiment": "Negative",
+    "team": "Technical support"
+  },
+  {
+    "text": "The app freezes after I tap the menu button.",
+    "category": "Bug report",
+    "priority": "P2",
+    "sentiment": "Frustrated",
+    "team": "Technical support"
+  },
+  {
+    "text": "I cannot update the phone number in my profile.",
+    "category": "Account",
+    "priority": "P3",
+    "sentiment": "Neutral",
+    "team": "Account team"
+  },
+  {
+    "text": "Someone may have accessed my account. Please investigate now.",
+    "category": "Account",
+    "priority": "P1",
+    "sentiment": "Frustrated",
+    "team": "Account team"
+  },
+  {
+    "text": "Please tell me how to close my account.",
+    "category": "Account",
+    "priority": "P4",
+    "sentiment": "Neutral",
+    "team": "Account team"
+  },
+  {
+    "text": "My package has not arrived and tracking has not updated.",
+    "category": "Other",
+    "priority": "P2",
+    "sentiment": "Negative",
+    "team": "Customer care"
+  },
+  {
+    "text": "Thank you for resolving my delivery concern.",
+    "category": "Other",
+    "priority": "P3",
+    "sentiment": "Positive",
+    "team": "Customer care"
+  },
+  {
+    "text": "I want to know whether you deliver to my area.",
+    "category": "Other",
+    "priority": "P4",
+    "sentiment": "Neutral",
+    "team": "Customer care"
+  },
+  {
+    "text": "The service has been terrible and I want to complain.",
+    "category": "Other",
+    "priority": "P3",
+    "sentiment": "Frustrated",
+    "team": "Customer care"
+  },
+  {
+    "text": "The invoice total does not match the amount shown at checkout.",
+    "category": "Billing",
+    "priority": "P2",
+    "sentiment": "Negative",
+    "team": "Payments team"
+  },
+  {
+    "text": "The reset link says expired even though I just received it.",
+    "category": "Account",
+    "priority": "P2",
+    "sentiment": "Frustrated",
+    "team": "Account team"
+  },
+  {
+    "text": "A blank screen appears when I open order history.",
+    "category": "Bug report",
+    "priority": "P3",
+    "sentiment": "Negative",
+    "team": "Technical support"
+  }
+]
